@@ -1,0 +1,32 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Large auxiliary datasets & run outputs
+aux_data/
+outputs*/
+*_outputs/
+blind_*_eval/
+site_saturation_*/
+
+# Local / OS / tool metadata
+.DS_Store
+Thumbs.db
+.env
+.ask-sol/

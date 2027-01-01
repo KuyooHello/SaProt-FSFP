@@ -1,0 +1,10 @@
+parent,mutant,metric_type,raw_score,note
+F18L:L35T,F18L:L35T:R52W,rank,1,synthetic holdout triple 1
+F18L:L35T,F18L:L35T:S22Y,rank,2,synthetic holdout unseen site 22
+F18L:L35T,F18L:L35T:I29V,rank,3,synthetic holdout unseen site 29
+F18L:L35T,F18L:L35T:K43R,rank,4,synthetic holdout unseen site 43
+F18L:L35T,F18L:L35T,rank,5,synthetic double mutant parent anchor
+F18L:L35T,F18L:L35T:Q49A,rank,6,synthetic holdout unseen site 49
+F18L:L35T,F18L:L35T:F64Q,rank,7,synthetic holdout triple 7
+F18L:L35T,F18L:L35T:M73E,rank,8,synthetic holdout triple 8
+F18L:L35T,F18L:L35T:E116K,rank,9,synthetic holdout unseen site 116

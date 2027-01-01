@@ -1,0 +1,37 @@
+batch_id,parent,mutant,metric_type,raw_score,note
+batch1_wt,WT,F18H,value,6.3,synthetic single panel 1
+batch1_wt,WT,L35P,value,5.6,synthetic single panel 2
+batch1_wt,WT,R52W,value,4.9,synthetic single panel 3
+batch1_wt,WT,F64L,value,4.2,synthetic single panel 4
+batch1_wt,WT,M73T,value,3.5,synthetic single panel 5
+batch1_wt,WT,V85F,value,2.8,synthetic single panel 6
+batch1_wt,WT,D102M,value,2.1,synthetic single panel 7
+batch1_wt,WT,L114W,value,1.4,synthetic single panel 8
+batch1_wt,WT,WT,value,0.0,synthetic WT anchor
+batch2_wt_combos,WT,F18L:L35V,value,7.2,synthetic combination 1
+batch2_wt_combos,WT,R52A:F64Q,value,6.3,synthetic combination 2
+batch2_wt_combos,WT,M73V:V85I,value,5.4,synthetic combination 3
+batch2_wt_combos,WT,D102M:L114A,value,4.5,synthetic combination 4
+batch2_wt_combos,WT,F18Q:R52H,value,3.6,synthetic combination 5
+batch2_wt_combos,WT,L35Y:M73E,value,2.7,synthetic combination 6
+batch2_wt_combos,WT,F64S:D102T,value,1.8,synthetic combination 7
+batch2_wt_combos,WT,V85L:L114F,value,0.9,synthetic combination 8
+batch2_wt_combos,WT,WT,value,0.0,synthetic WT anchor
+batch3_rank_panel,F18L:L35V,F18L:L35V:R52W,rank,1,synthetic rank 1
+batch3_rank_panel,F18L:L35V,F18L:L35V:F64L,rank,2,synthetic rank 2
+batch3_rank_panel,F18L:L35V,F18L:L35V:M73T,rank,3,synthetic rank 3
+batch3_rank_panel,F18L:L35V,F18L:L35V:V85I,rank,4,synthetic rank 4
+batch3_rank_panel,F18L:L35V,F18L:L35V:D102N,rank,5,synthetic rank 5
+batch3_rank_panel,F18L:L35V,F18L:L35V:L114A,rank,6,synthetic rank 6
+batch3_rank_panel,F18L:L35V,F18L:L35V:P68A,rank,7,synthetic rank 7
+batch3_rank_panel,F18L:L35V,F18L:L35V:W77Y,rank,8,synthetic rank 8
+batch3_rank_panel,F18L:L35V,F18L:L35V,rank,9,double mutant parent anchor
+batch4_substrate_left,R52W,F18L:R52W,value_low,1.1,synthetic residual substrate 1
+batch4_substrate_left,R52W,L35T:R52W,value_low,1.8,synthetic residual substrate 2
+batch4_substrate_left,R52W,R52W:F64Y,value_low,2.4,synthetic residual substrate 3
+batch4_substrate_left,R52W,R52W:M73L,value_low,3.2,synthetic residual substrate 4
+batch4_substrate_left,R52W,R52W:V85A,value_low,4.0,synthetic residual substrate 5
+batch4_substrate_left,R52W,R52W:D102E,value_low,4.9,synthetic residual substrate 6
+batch4_substrate_left,R52W,R52W:L114I,value_low,5.7,synthetic residual substrate 7
+batch4_substrate_left,R52W,R52W:E105Q,value_low,6.5,synthetic residual substrate 8
+batch4_substrate_left,R52W,R52W,value_low,7.5,single mutant parent anchor

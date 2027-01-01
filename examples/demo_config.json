@@ -1,0 +1,43 @@
+{
+  "wt_json": "examples/toy_wt_prepared.json",
+  "csv": "examples/toy_multibatch_assays.csv",
+  "aux_dms_dir": "examples/toy_aux_dms",
+  "msa_fasta": "examples/toy_msa.fasta",
+  "gemme_csv": "examples/toy_gemme.csv",
+  "scaffolds": [
+    "F18L:L35V",
+    "R52W"
+  ],
+  "protected_positions": [
+    25,
+    58,
+    90
+  ],
+  "partner_mutations": [
+    "F18L",
+    "L35T",
+    "R52W",
+    "F64L"
+  ],
+  "hotspot_positions": [
+    18,
+    35,
+    52,
+    64,
+    73,
+    85,
+    102,
+    114
+  ],
+  "exclude_mutants": [],
+  "shortlist_per_track": 10,
+  "min_ca_dist": 5.0,
+  "min_plddt": 80.0,
+  "epistasis_checks": [
+    {
+      "batch_id": "batch4_substrate_left",
+      "higher": "F18L:R52W",
+      "lower": "R52W"
+    }
+  ]
+}
